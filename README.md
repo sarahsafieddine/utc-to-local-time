@@ -10,8 +10,10 @@ Usage
 pythonimport xarray as xr
 from utc_to_local_time import utc_to_local_time
 
-da_utc: xr.DataArray with dims (hour, lat, lon), hour length = 24
-da_lt = utc_to_local_time(da_utc)
+*da_utc*: xr.DataArray with dims (hour, lat, lon), hour length = 24
+
+*da_lt* = utc_to_local_time(da_utc)
+
 Longitudes can be in either the 0–360° or −180–180° convention; the function handles both.
 
 Requirements
