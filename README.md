@@ -5,18 +5,23 @@ When computing monthly diurnal climatologies from satellite or reanalysis data, 
 This script provides two functions:
 FunctionDescriptiontimezone_shift_from_lonComputes an integer timezone offset (hours) from longitude, using 15° bands centred on the Greenwich meridianutc_to_local_timeCyclically shifts a (hour, lat, lon) DataArray from UTC to LST, column by column
 The conversion uses integer solar time zones (one hour per 15° of longitude). No daylight saving time is applied.
+
 Usage
 pythonimport xarray as xr
 from utc_to_local_time import utc_to_local_time
 
-# da_utc: xr.DataArray with dims (hour, lat, lon), hour length = 24
+da_utc: xr.DataArray with dims (hour, lat, lon), hour length = 24
 da_lt = utc_to_local_time(da_utc)
 Longitudes can be in either the 0–360° or −180–180° convention; the function handles both.
+
 Requirements
 numpy
 xarray
 Install with:
 bashpip install numpy xarray
+
+
+
 Citation
 If you use this code, please cite the associated paper:
 
